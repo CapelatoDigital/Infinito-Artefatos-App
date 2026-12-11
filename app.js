@@ -1,6 +1,6 @@
 'use strict';
 /* App Café Artefatos — estoque e vendas (Supabase) */
-const VERSAO = '2026-12-11.2'; // mudar junto com version.json a cada publicação
+const VERSAO = '2026-12-11.3'; // mudar junto com version.json a cada publicação
 
 const CATS = ['Pulseiras', 'Colares', 'Incensos', 'Chaveiros', 'Pedras', 'Outros'];
 const PAGS = ['Pix', 'Dinheiro', 'Cartão de débito', 'Cartão de crédito'];
