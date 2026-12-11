@@ -1,6 +1,6 @@
-# App Infinito Artefatos
+# App Café Artefatos
 
-Controle de estoque e lançamento de vendas da Infinito Artefatos. Funciona como site no Chrome e pode ser **instalado** no celular e no computador.
+Controle de estoque e lançamento de vendas da Café Artefatos. Funciona como site no Chrome e pode ser **instalado** no celular e no computador.
 
 - **Site:** HTML/JS puro, sem etapa de build, publicado na **Vercel**
 - **Banco, login e fotos:** **Supabase**, com login pelo Google

@@ -1,7 +1,7 @@
 {
-  "name": "App Infinito Artefatos",
-  "short_name": "Infinito",
-  "description": "Controle de estoque e vendas da Infinito Artefatos.",
+  "name": "App Café Artefatos",
+  "short_name": "Café Artefatos",
+  "description": "Controle de estoque e vendas da Café Artefatos.",
   "lang": "pt-BR",
   "start_url": "/",
   "scope": "/",
