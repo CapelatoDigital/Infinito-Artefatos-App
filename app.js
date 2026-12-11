@@ -1,6 +1,7 @@
 'use strict';
 /* App Café Artefatos — estoque e vendas (Supabase) */
-const VERSAO = '2026-12-11.4'; // mudar junto com version.json a cada publicação
+const VERSAO = '2026-12-11.5'; // mudar junto com version.json a cada publicação
+if (location.hostname === 'infinito-artefatos.vercel.app') location.replace('https://cafeartefatos.vercel.app' + location.pathname + location.search + location.hash); // endereço novo da marca
 
 const CATS = ['Pulseiras', 'Colares', 'Incensos', 'Chaveiros', 'Pedras', 'Outros'];
 const PAGS = ['Pix', 'Dinheiro', 'Cartão de débito', 'Cartão de crédito'];

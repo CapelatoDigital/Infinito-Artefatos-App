@@ -32,5 +32,18 @@
         }
       ]
     }
+  ],
+  "redirects": [
+    {
+      "source": "/((?!sw\\.js$).*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "infinito-artefatos.vercel.app"
+        }
+      ],
+      "destination": "https://cafeartefatos.vercel.app/$1",
+      "permanent": false
+    }
   ]
 }
